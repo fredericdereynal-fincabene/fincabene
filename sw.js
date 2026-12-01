@@ -6,7 +6,7 @@
 //   - Si pas d'internet -> on ressert la derniere version cachee
 // ============================================================
 
-const CACHE = 'fincabene-v1';
+const CACHE = 'fincabene-v2';   // 01/12/2026 bascule : borra del teléfono las páginas antiguas guardadas
 
 // Fichiers de base toujours mis en cache
 const CORE = [
